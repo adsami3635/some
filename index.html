@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Something</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background">
+
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="stars" id="stars"></div>
+
+</div>
+
+
+<main class="container">
+
+
+    <!-- =================================================
+         STEP 1
+    ================================================== -->
+
+    <section class="step active" id="step1">
+
+        <div class="top-label">
+            A LITTLE SOMETHING
+        </div>
+
+        <div class="main-icon">
+            👀
+        </div>
+
+        <h1>
+            You wanna see<br>
+            <span>something?</span>
+        </h1>
+
+        <p class="intro">
+            Kuch special laya hn aap kelye dekhoge...
+        </p>
+
+        <p class="sub-intro">
+            Nothing serious. Probably. 😌
+        </p>
+
+        <button class="main-button" id="showButton">
+            Show me <span>→</span>
+        </button>
+
+        <div class="hint">
+            <span class="dot"></span>
+            Your curiosity brought you here.
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         FIRST MEME
+    ================================================== -->
+
+    <section class="step" id="memeScreen">
+
+        <div class="top-label">
+            OKAY... HERE YOU GO
+        </div>
+
+        <div class="meme-container">
+
+            <img
+                src="a1.png"
+                alt="Funny meme"
+            >
+
+        </div>
+
+        <h2>
+            😂 That was necessary.
+        </h2>
+
+        <p class="meme-note">
+            Don't ask why.
+        </p>
+
+        <button
+            class="main-button"
+            id="continueButton"
+        >
+            Okay, continue <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 2 MATH
+    ================================================== -->
+
+    <section class="step" id="step2">
+
+        <div class="top-label">
+            QUICK CHALLENGE
+        </div>
+
+        <div class="challenge-icon">
+            🧠
+        </div>
+
+        <h1 class="small-title">
+            Let's see how<br>
+            <span>smart you are.</span>
+        </h1>
+
+        <p class="intro">
+            Simple He zada sochne ki zarort nhi he.
+        </p>
+
+        <div class="math-box">
+
+            <div class="math-question">
+                50 − 50 = ?
+            </div>
+
+            <input
+                id="mathInput"
+                class="math-input"
+                type="number"
+                placeholder="Your answer"
+                autocomplete="off"
+            >
+
+            <button
+                class="main-button"
+                id="submitMath"
+            >
+                Submit answer <span>→</span>
+            </button>
+
+            <div
+                class="math-result"
+                id="mathResult"
+            ></div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button
+                class="nav-button"
+                id="mathBack"
+            >
+                🔙 Back
+            </button>
+
+            <button
+                class="nav-button next-button"
+                id="mathNext"
+            >
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         WRONG ANSWER
+    ================================================== -->
+
+    <section class="step" id="wrongScreen">
+
+        <div class="top-label">
+            SYSTEM DECISION
+        </div>
+
+        <div class="warning-icon">
+            ⚠️
+        </div>
+
+        <h1 class="small-title">
+            Answer <span>Rejected.</span>
+        </h1>
+
+        <div class="wrong-card">
+
+            <div class="wrong-title">
+                ❌ WRONG ANSWER 😂 😂 😂
+            </div>
+
+            <p>
+                Your answer was incorrect. Ghlt hi hoga na maths lya hota to aj engineer hota 😂😂😂
+            </p>
+
+            <div class="correct-answer">
+                Correct answer:
+                <strong>150</strong>
+                😂😂😂
+            </div>
+
+            <div class="fine-line">
+                Fine required to continue:
+            </div>
+
+            <div class="fine-price">
+                Rs. 500
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button
+                class="nav-button"
+                id="wrongBack"
+            >
+                🔙 Back
+            </button>
+
+            <button
+                class="nav-button next-button"
+                id="wrongNext"
+            >
+                Next →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         PAYMENT PRANK
+    ================================================== -->
+
+    <section class="step" id="paymentScreen">
+
+        <div class="top-label">
+            PAYMENT REQUIRED
+        </div>
+
+        <div class="payment-icon">
+            💸
+        </div>
+
+        <h1 class="small-title">
+            Pay <span>Rs. 500</span>
+        </h1>
+
+        <p class="intro">
+            Your answer was wrong.
+        </p>
+
+        <div class="payment-box">
+
+            <div class="fake-payment">
+
+                <span>
+                    Penalty
+                </span>
+
+                <strong>
+                    Rs. 500
+                </strong>
+
+            </div>
+
+            <div class="fake-payment">
+
+                <span>
+                    Status
+                </span>
+
+                <strong class="pending">
+                    Pending
+                </strong>
+
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button
+                class="nav-button"
+                id="paymentBack"
+            >
+                🔙 Back
+            </button>
+
+            <button
+                class="pay-button"
+                id="payButton"
+            >
+                💸 Pay Rs. 500
+            </button>
+
+        </div>
+
+        <div
+            class="payment-result"
+            id="paymentResult"
+        ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 3 GAME
+    ================================================== -->
+
+    <section class="step" id="step3">
+
+        <div class="top-label">
+            MINI GAME
+        </div>
+
+        <div class="game-icon">
+            🎮
+        </div>
+
+        <h1 class="small-title">
+            Catch it<br>
+            <span>if you can.</span>
+        </h1>
+
+        <p class="intro">
+            Catch the button 5 times.
+        </p>
+
+        <div
+            class="game-area"
+            id="gameArea"
+        >
+
+            <button id="target">
+                Catch me!
+            </button>
+
+        </div>
+
+        <div
+            class="game-score"
+            id="gameScore"
+        >
+            Score: 0 / 5
+        </div>
+
+        <div class="navigation">
+
+            <button
+                class="nav-button"
+                id="startGame"
+            >
+                Start Game
+            </button>
+
+        </div>
+
+        <div
+            class="game-result"
+            id="gameResult"
+        ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 4 PUZZLE
+    ================================================== -->
+
+    <section class="step" id="step4">
+
+        <div class="top-label">
+            OBSERVATION TEST
+        </div>
+
+        <div class="challenge-icon">
+            👀
+        </div>
+
+        <h1 class="small-title">
+            Find the<br>
+            <span>odd one.</span>
+        </h1>
+
+        <p class="intro">
+            One tile is different. Find it.
+        </p>
+
+        <div
+            class="odd-grid"
+            id="oddGrid"
+        ></div>
+
+        <div
+            class="puzzle-result"
+            id="puzzleResult"
+        ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 5 MIND READER
+    ================================================== -->
+
+    <section class="step" id="step5">
+
+        <div class="top-label">
+            ONE WEIRD EXPERIMENT
+        </div>
+
+        <div class="challenge-icon">
+            🧠
+        </div>
+
+        <h1 class="small-title">
+            Let's see if I can<br>
+            <span>read your mind.</span>
+        </h1>
+
+        <p class="intro">
+            Pick ONE card without thinking too much.
+        </p>
+
+        <div class="mind-cards">
+
+            <button
+                class="mind-card"
+                data-card="A"
+            >
+                🃏
+            </button>
+
+            <button
+                class="mind-card"
+                data-card="B"
+            >
+                🃏
+            </button>
+
+            <button
+                class="mind-card"
+                data-card="C"
+            >
+                🃏
+            </button>
+
+        </div>
+
+        <div
+            class="mind-result"
+            id="mindResult"
+        ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 6 FAKE END
+    ================================================== -->
+
+    <section class="step" id="step6">
+
+        <div class="top-label">
+            FINAL STEP
+        </div>
+
+        <div class="main-icon">
+            👋
+        </div>
+
+        <h1 class="small-title">
+            Alright...<br>
+            <span>that's it.</span>
+        </h1>
+
+        <p class="intro">
+            Thanks for playing.
+        </p>
+
+        <div class="fake-end">
+            THE END
+        </div>
+
+        <button
+            class="main-button"
+            id="goodbyeButton"
+        >
+            Goodbye 👋
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         COUNTDOWN
+    ================================================== -->
+
+    <section
+        class="step"
+        id="countdownScreen"
+    >
+
+        <div class="top-label">
+            CLOSING...
+        </div>
+
+        <div
+            class="countdown-number"
+            id="countdownNumber"
+        >
+            10
+        </div>
+
+        <p class="intro">
+            Ending experience...
+        </p>
+
+    </section>
+
+
+    <!-- =================================================
+         ONE MORE TIME
+    ================================================== -->
+
+    <section
+        class="step"
+        id="oneMoreTime"
+    >
+
+        <div class="top-label">
+            WAIT...
+        </div>
+
+        <div class="one-more-time">
+            One more time...
+        </div>
+
+        <div class="eye-row">
+            👀 👀 👀
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         SECOND MEME
+    ================================================== -->
+
+    <section
+        class="step"
+        id="fakeMemeScreen"
+    >
+
+        <div class="top-label">
+            WAIT...
+        </div>
+
+        <div class="meme-container">
+
+            <img
+                src="a2.png"
+                alt="Second funny meme"
+            >
+
+        </div>
+
+        <h2>
+            😂 You really thought that was the end?
+        </h2>
+
+        <p class="meme-note">
+            Nice try.
+        </p>
+
+        <button
+            class="main-button"
+            id="afterFakeMeme"
+        >
+            Okay... continue <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 7
+    ================================================== -->
+
+    <section class="step" id="step7">
+
+        <div class="top-label">
+            ONE LAST THING
+        </div>
+
+        <div class="main-icon">
+            👀
+        </div>
+
+        <h1 class="small-title">
+            Before you leave...
+        </h1>
+
+        <p class="intro">
+            There's one last thing<br>
+            I want you to see.
+        </p>
+
+        <button
+            class="main-button"
+            id="openBook"
+        >
+            Open <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         STEP 8 MEMORY BOOK
+    ================================================== -->
+
+    <section
+        class="step"
+        id="step8"
+    >
+
+        <div class="book">
+
+            <div class="book-top">
+
+                <span id="pageIndicator">
+                    PAGE 1 OF 3
+                </span>
+
+            </div>
+
+            <h2 id="bookTitle">
+                From the beginning...
+            </h2>
+
+            <div class="book-photos">
+
+                <img
+                    id="photo1"
+                    src="https://picsum.photos/800/600?random=101"
+                    alt="Memory 1"
+                >
+
+                <img
+                    id="photo2"
+                    src="https://picsum.photos/800/600?random=102"
+                    alt="Memory 2"
+                >
+
+            </div>
+
+            <p id="bookText">
+                Some people enter your life as friends.
+                Somehow, you became family.
+            </p>
+
+            <div class="book-navigation">
+
+                <button
+                    class="nav-button"
+                    id="previousPage"
+                    style="display:none"
+                >
+                    ← Back
+                </button>
+
+                <button
+                    class="main-button"
+                    id="nextPage"
+                >
+                    Next Page →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         FINAL BIRTHDAY
+    ================================================== -->
+
+    <section
+        class="step"
+        id="finalWish"
+    >
+
+        <div class="birthday-label">
+            A MESSAGE FOR YOU
+        </div>
+
+        <h1 class="birthday-title">
+            Happy Birthday,<br>
+            <span>Ali! 🎉</span>
+        </h1>
+
+
+        <!-- REALISTIC STYLE CAKE -->
+
+        <div class="realistic-cake">
+
+            <div class="cake-candles">
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+
+            </div>
+
+            <div class="cake-top">
+
+                <div class="cream"></div>
+
+            </div>
+
+            <div class="cake-body">
+
+                <div class="cake-decoration"></div>
+
+                <div class="cake-name">
+                    ALI
+                </div>
+
+            </div>
+
+            <div class="cake-plate"></div>
+
+        </div>
+
+
+        <div class="wish-message">
+
+            <p>
+                Happy Birthday, Abrar Ali ❤️
+            </p>
+
+            <p>
+                From childhood memories to all these years,
+                you've never been just a friend to me.
+                You're like a brother, and I'm genuinely grateful
+                that life gave me someone like you.
+            </p>
+
+            <p>
+                May Allah bless you with happiness, good health,
+                success and countless beautiful moments ahead.
+            </p>
+
+            <p>
+                Stay the same crazy, kind and unforgettable person
+                you've always been.
+            </p>
+
+            <p>
+                Here's to many more years, more memories,
+                more laughter and many more stupid adventures together. ❤️
+            </p>
+
+        </div>
+
+
+        <button
+            class="main-button"
+            id="partyButton"
+        >
+            One last question <span>→</span>
+        </button>
+
+    </section>
+
+
+    <!-- =================================================
+         PARTY
+    ================================================== -->
+
+    <section
+        class="step"
+        id="partyScreen"
+    >
+
+        <div class="top-label">
+            VERY IMPORTANT QUESTION
+        </div>
+
+        <div class="party-icon">
+            💸
+        </div>
+
+        <h1 class="small-title">
+            Birthday party ka<br>
+            <span>kharcha karo ge?</span>
+        </h1>
+
+        <p class="intro">
+            There are only two possible answers.
+        </p>
+
+        <div class="yes-buttons">
+
+            <button
+                class="yes-button"
+                id="yesOne"
+            >
+                YES 😎
+            </button>
+
+            <button
+                class="yes-button"
+                id="yesTwo"
+            >
+                YES 😂
+            </button>
+
+        </div>
+
+        <div
+            class="party-result"
+            id="partyResult"
+        ></div>
+
+    </section>
+
+
+    <!-- =================================================
+         FINAL END
+    ================================================== -->
+
+    <section
+        class="step"
+        id="finalEnd"
+    >
+
+        <div class="final-heart">
+            ❤️
+        </div>
+
+        <div class="top-label">
+            THAT'S ALL
+        </div>
+
+        <h1 class="small-title">
+            Now seriously...
+        </h1>
+
+        <p class="final-message">
+
+            Happy Birthday, Ali.
+
+            <br><br>
+
+            Stay happy. Stay blessed.
+            And never change the crazy person
+            you've always been.
+
+            <br><br>
+
+            More memories are waiting. ❤️
+
+        </p>
+
+        <div class="end-line"></div>
+
+        <p class="small-end">
+            Until the next adventure...
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- =================================================
+     AUDIO
+================================================== -->
+
+<audio
+    id="memeAudio"
+    preload="auto"
+>
+    <source
+        src="aa.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+
+
+<audio
+    id="memeAudio2"
+    preload="auto"
+>
+    <source
+        src="az.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+<audio
+    id="memoryMusic"
+    preload="auto"
+    loop
+>
+    <source
+        src="ab.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
